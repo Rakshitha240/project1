@@ -3,3 +3,4 @@ Git is lightning fast and has a huge ecosystem of GUIs, hosting services, and co
 
 
 git is version control
+github is used store all your projects
